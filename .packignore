@@ -1,0 +1,11 @@
+.minecraft/.cache
+.minecraft/.vscode
+.minecraft/XaeroWaypoints_BACKUP240807
+.minecraft/backups
+.minecraft/logs
+.minecraft/saves
+.minecraft/servers.dat
+.minecraft/servers.dat_old
+.minecraft/usercache.json
+.minecraft/usernamecache.json
+.minecraft/xaero

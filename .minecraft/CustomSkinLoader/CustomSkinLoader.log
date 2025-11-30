@@ -1,0 +1,275 @@
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: CustomSkinLoader 14.25
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: DataDir: D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Operating System: Windows Server 2022 (amd64) version 10.0
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Java Version: 21.0.7, Eclipse Adoptium
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Minecraft: 1.20.1
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Config File: D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\CustomSkinLoader.json
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Try to load config.
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Successfully load config.
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: GameProfile
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: MojangAPI
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: Legacy
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: CustomSkinAPI
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: CustomSKinAPIPlus
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: UniSkinAPI
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: ElyByAPI
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: GlitchlessAPI
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: MinecraftCapesAPI
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: WynntilsAPI
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: Successfully update config.
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: version : 14.25
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: buildNumber : 34
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: loadlist : [{ "name": "GameProfile", "type": "GameProfile" }, { "name": "Mojang", "type": "MojangAPI", "apiRoot": "https://api.mojang.com/", "sessionRoot": "https://sessionserver.mojang.com/" }, { "name": "LittleSkin", "type": "CustomSkinAPI", "root": "https://littleskin.cn/csl/" }, { "name": "BlessingSkin", "type": "CustomSkinAPI", "root": "https://skin.prinzeugen.net/" }, { "name": "ElyBy", "type": "ElyByAPI", "root": "http://skinsystem.ely.by/textures/" }, { "name": "SkinMe", "type": "UniSkinAPI", "root": "http://www.skinme.cc/uniskin/" }, { "name": "TLauncher", "type": "ElyByAPI", "root": "https://auth.tlauncher.org/skin/profile/texture/login/" }, { "name": "GlitchlessGames", "type": "GlitchlessAPI", "root": "https://games.glitchless.ru/api/minecraft/users/profiles/textures/?nickname=" }, { "name": "LocalSkin", "type": "Legacy", "checkPNG": "false", "skin": "LocalSkin/skins/{USERNAME}.png", "model": "auto", "cape": "LocalSkin/capes/{USERNAME}.png", "elytra": "LocalSkin/elytras/{USERNAME}.png" }, { "name": "MinecraftCapes", "type": "MinecraftCapesAPI", "root": "https://api.minecraftcapes.net/profile/" }, { "name": "OptiFine", "type": "Legacy", "checkPNG": "false", "model": "auto", "cape": "https://optifine.net/capes/{USERNAME}.png" }, { "name": "Wynntils", "type": "WynntilsAPI", "root": "https://athena.wynntils.com/user/getInfo" }, { "name": "CloakPlus", "type": "Legacy", "checkPNG": "false", "model": "auto", "cape": "http://161.35.130.99/capes/{USERNAME}.png" }, { "name": "Cosmetica", "type": "Legacy", "checkPNG": "false", "model": "auto", "cape": "https://api.cosmetica.cc/get/cloak?username={USERNAME}&uuid={STANDARD_UUID}&nothirdparty" }]
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: enableDynamicSkull : true
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: enableTransparentSkin : true
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: forceLoadAllTextures : true
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: enableCape : true
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: threadPoolSize : 8
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: enableLogStdOut : false
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: cacheExpiry : 30
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: forceUpdateSkull : false
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: enableLocalProfileCache : false
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: enableCacheAutoClean : false
+[2025-11-25 22:47:28] [Render thread/INFO] [CustomSkinLoader Core]: forceDisableCache : false
+[2025-11-25 22:47:28] [smallru8/INFO] [CustomSkinLoader Core]: Loading smallru8's profile.
+[2025-11-25 22:47:28] [smallru8/INFO] [CustomSkinLoader Core]: 1/14 Try to load profile from 'GameProfile'.
+[2025-11-25 22:47:28] [smallru8/INFO] [CustomSkinLoader Core]: Default profile will be used.
+[2025-11-25 22:47:28] [smallru8/INFO] [CustomSkinLoader Core]: 2/14 Try to load profile from 'Mojang'.
+[2025-11-25 22:47:28] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.mojang.com/profiles/minecraft'.
+[2025-11-25 22:47:28] [smallru8/INFO] [CustomSkinLoader Core]: Payload: ["smallru8"]
+[2025-11-25 22:47:29] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Loading Hi_YueNight's profile.
+[2025-11-25 22:47:29] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 1/14 Try to load profile from 'GameProfile'.
+[2025-11-25 22:47:29] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Default profile will be used.
+[2025-11-25 22:47:29] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 2/14 Try to load profile from 'Mojang'.
+[2025-11-25 22:47:29] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.mojang.com/profiles/minecraft'.
+[2025-11-25 22:47:29] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Payload: ["Hi_YueNight"]
+[2025-11-25 22:47:29] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 77)
+[2025-11-25 22:47:29] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Content: [ {
+  "id" : "2e166b462a8f4f019769db0dab7af561",
+  "name" : "Hi_YueNight"
+} ]
+[2025-11-25 22:47:29] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://sessionserver.mojang.com/session/minecraft/profile/2e166b462a8f4f019769db0dab7af561'.
+[2025-11-25 22:47:29] [smallru8/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 74)
+[2025-11-25 22:47:29] [smallru8/DEBUG] [CustomSkinLoader Core]: Content: [ {
+  "id" : "f2bf90b09ff149b587319e7c7a1f56d9",
+  "name" : "smallru8"
+} ]
+[2025-11-25 22:47:29] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://sessionserver.mojang.com/session/minecraft/profile/f2bf90b09ff149b587319e7c7a1f56d9'.
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 617)
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 617 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\4efb7d5da5c5ae623bffed7280e09464dc720ab9' , Expire: 1764082080)
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Content: {
+  "id" : "2e166b462a8f4f019769db0dab7af561",
+  "name" : "Hi_YueNight",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc2NDA4MjAzMjQ5MiwKICAicHJvZmlsZUlkIiA6ICIyZTE2NmI0NjJhOGY0ZjAxOTc2OWRiMGRhYjdhZjU2MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJIaV9ZdWVOaWdodCIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81YjcxODBhYWQ5NGE4OTAzMzNlMWNhMDY1Y2UwZGNmNWJkNTNkYjU1YmQ1YjYyMTAzOTM4YWVkOTQ2NmEyOGVjIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+  } ],
+  "profileActions" : [ ]
+}
+[2025-11-25 22:47:30] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 3/14 Try to load profile from 'LittleSkin'.
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://littleskin.cn/csl/Hi_YueNight.json'.
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 610)
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 610 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\3cda9980cb0c036452a4ca38cd707d4e373e091c' , Expire: 1764082080)
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Content: {
+  "id" : "f2bf90b09ff149b587319e7c7a1f56d9",
+  "name" : "smallru8",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc2NDA4MjAzMDMxOSwKICAicHJvZmlsZUlkIiA6ICJmMmJmOTBiMDlmZjE0OWI1ODczMTllN2M3YTFmNTZkOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzbWFsbHJ1OCIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lMjUyYjdhZGI4NWIzOWRmNWY1YTgxNDcyZmJlM2MzNWEwNDVhZTMxYmEyMDNmNDgyZmRlYmRhNDNmMjY4NzhiIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+  } ],
+  "profileActions" : [ ]
+}
+[2025-11-25 22:47:30] [smallru8/INFO] [CustomSkinLoader Core]: 3/14 Try to load profile from 'LittleSkin'.
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://littleskin.cn/csl/smallru8.json'.
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: -1)
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: -1)
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 2 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\5bcf777cd55064b71e7f104f3e289141d24d09a9' , Expire: 1764082144)
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Content: {}
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 2 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\283bc3443c95862c737c52de8a72a48e74b38e2a' , Expire: 1764082144)
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Content: {}
+[2025-11-25 22:47:30] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Both skin and cape not found.
+[2025-11-25 22:47:30] [smallru8/INFO] [CustomSkinLoader Core]: Both skin and cape not found.
+[2025-11-25 22:47:30] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 4/14 Try to load profile from 'BlessingSkin'.
+[2025-11-25 22:47:30] [smallru8/INFO] [CustomSkinLoader Core]: 4/14 Try to load profile from 'BlessingSkin'.
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://skin.prinzeugen.net/smallru8.json'.
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://skin.prinzeugen.net/Hi_YueNight.json'.
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:30] [smallru8/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:30] [smallru8/INFO] [CustomSkinLoader Core]: 5/14 Try to load profile from 'ElyBy'.
+[2025-11-25 22:47:30] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'http://skinsystem.ely.by/textures/smallru8'.
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:30] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:30] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 5/14 Try to load profile from 'ElyBy'.
+[2025-11-25 22:47:30] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'http://skinsystem.ely.by/textures/Hi_YueNight'.
+[2025-11-25 22:47:31] [smallru8/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 149)
+[2025-11-25 22:47:31] [smallru8/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 149 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\2e156e0464dda575f15c08f0e9e7a650f2290c78' , Expire: 1764082145)
+[2025-11-25 22:47:31] [smallru8/DEBUG] [CustomSkinLoader Core]: Content: {"SKIN":{"url":"http://textures.minecraft.net/texture/e252b7adb85b39df5f5a81472fbe3c35a045ae31ba203f482fdebda43f26878b","metadata":{"model":"slim"}}}
+[2025-11-25 22:47:31] [smallru8/INFO] [CustomSkinLoader Core]: 6/14 Try to load profile from 'SkinMe'.
+[2025-11-25 22:47:31] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'http://www.skinme.cc/uniskin/smallru8.json'.
+[2025-11-25 22:47:31] [smallru8/DEBUG] [CustomSkinLoader Core]: Failed to request http://www.skinme.cc/uniskin/smallru8.json (Exception: java.net.UnknownHostException: www.skinme.cc)
+[2025-11-25 22:47:31] [smallru8/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:31] [smallru8/INFO] [CustomSkinLoader Core]: 7/14 Try to load profile from 'TLauncher'.
+[2025-11-25 22:47:31] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://auth.tlauncher.org/skin/profile/texture/login/smallru8'.
+[2025-11-25 22:47:31] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 149)
+[2025-11-25 22:47:31] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 149 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\d76d1b26c8de0389900dae72979c05fd48060f4b' , Expire: 1764082146)
+[2025-11-25 22:47:31] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Content: {"SKIN":{"url":"http://textures.minecraft.net/texture/5b7180aad94a890333e1ca065ce0dcf5bd53db55bd5b62103938aed9466a28ec","metadata":{"model":"slim"}}}
+[2025-11-25 22:47:31] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 6/14 Try to load profile from 'SkinMe'.
+[2025-11-25 22:47:31] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'http://www.skinme.cc/uniskin/Hi_YueNight.json'.
+[2025-11-25 22:47:31] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Failed to request http://www.skinme.cc/uniskin/Hi_YueNight.json (Exception: java.net.UnknownHostException: www.skinme.cc)
+[2025-11-25 22:47:31] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:31] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 7/14 Try to load profile from 'TLauncher'.
+[2025-11-25 22:47:31] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://auth.tlauncher.org/skin/profile/texture/login/Hi_YueNight'.
+[2025-11-25 22:47:32] [smallru8/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: -1)
+[2025-11-25 22:47:32] [smallru8/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 149 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\57bf93f77c0c021ce13b2cd529da325e8f509f89' , Expire: 1764082144)
+[2025-11-25 22:47:32] [smallru8/DEBUG] [CustomSkinLoader Core]: Content: {"SKIN":{"url":"http://textures.minecraft.net/texture/e252b7adb85b39df5f5a81472fbe3c35a045ae31ba203f482fdebda43f26878b","metadata":{"model":"slim"}}}
+[2025-11-25 22:47:32] [smallru8/INFO] [CustomSkinLoader Core]: 8/14 Try to load profile from 'GlitchlessGames'.
+[2025-11-25 22:47:32] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://games.glitchless.ru/api/minecraft/users/profiles/textures/?nickname=smallru8'.
+[2025-11-25 22:47:32] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: -1)
+[2025-11-25 22:47:32] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 149 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\003706cf1b288a3bbcea0c2249dd6be8209b1ef8' , Expire: 1764082142)
+[2025-11-25 22:47:32] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Content: {"SKIN":{"url":"http://textures.minecraft.net/texture/5b7180aad94a890333e1ca065ce0dcf5bd53db55bd5b62103938aed9466a28ec","metadata":{"model":"slim"}}}
+[2025-11-25 22:47:32] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 8/14 Try to load profile from 'GlitchlessGames'.
+[2025-11-25 22:47:32] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://games.glitchless.ru/api/minecraft/users/profiles/textures/?nickname=Hi_YueNight'.
+[2025-11-25 22:47:33] [smallru8/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:33] [smallru8/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:33] [smallru8/INFO] [CustomSkinLoader Core]: 9/14 Try to load profile from 'LocalSkin'.
+[2025-11-25 22:47:33] [smallru8/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:33] [smallru8/INFO] [CustomSkinLoader Core]: 10/14 Try to load profile from 'MinecraftCapes'.
+[2025-11-25 22:47:33] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.minecraftcapes.net/profile/f2bf90b09ff149b587319e7c7a1f56d9'.
+[2025-11-25 22:47:33] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:33] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:33] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 9/14 Try to load profile from 'LocalSkin'.
+[2025-11-25 22:47:33] [Hi_YueNight/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:33] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 10/14 Try to load profile from 'MinecraftCapes'.
+[2025-11-25 22:47:33] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.minecraftcapes.net/profile/2e166b462a8f4f019769db0dab7af561'.
+[2025-11-25 22:47:33] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: -1)
+[2025-11-25 22:47:33] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 152 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\092ca877271283f7e5ce3d828ccfd7ab05a2c285' , Expire: 1764085653)
+[2025-11-25 22:47:33] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Content: {"animatedCape":false,"capeGlint":false,"upsideDown":false,"animated_cape_url":null,"cape_url":null,"ear_url":null,"textures":{"cape":null,"ears":null}}
+[2025-11-25 22:47:33] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Both skin and cape not found.
+[2025-11-25 22:47:33] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 11/14 Try to load profile from 'OptiFine'.
+[2025-11-25 22:47:33] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://optifine.net/capes/Hi_YueNight.png'.
+[2025-11-25 22:47:33] [smallru8/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 304 , Content Length: -1)
+[2025-11-25 22:47:33] [smallru8/DEBUG] [CustomSkinLoader Core]: Cache file found (Length: 152 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\2538a6aaed9bb0922a2f61204635b58a1d811eaf' , Expire: 0)
+[2025-11-25 22:47:33] [smallru8/INFO] [CustomSkinLoader Core]: Try to load from cache 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\2538a6aaed9bb0922a2f61204635b58a1d811eaf'.
+[2025-11-25 22:47:33] [smallru8/DEBUG] [CustomSkinLoader Core]: Successfully load from cache
+[2025-11-25 22:47:33] [smallru8/DEBUG] [CustomSkinLoader Core]: Content: {"animatedCape":false,"capeGlint":false,"upsideDown":false,"animated_cape_url":null,"cape_url":null,"ear_url":null,"textures":{"cape":null,"ears":null}}
+[2025-11-25 22:47:33] [smallru8/INFO] [CustomSkinLoader Core]: Both skin and cape not found.
+[2025-11-25 22:47:33] [smallru8/INFO] [CustomSkinLoader Core]: 11/14 Try to load profile from 'OptiFine'.
+[2025-11-25 22:47:33] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://optifine.net/capes/smallru8.png'.
+[2025-11-25 22:47:34] [smallru8/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:34] [smallru8/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:34] [smallru8/INFO] [CustomSkinLoader Core]: 12/14 Try to load profile from 'Wynntils'.
+[2025-11-25 22:47:34] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://athena.wynntils.com/user/getInfo'.
+[2025-11-25 22:47:34] [smallru8/INFO] [CustomSkinLoader Core]: Payload: {"uuid":"f2bf90b0-9ff1-49b5-8731-9e7c7a1f56d9"}
+[2025-11-25 22:47:34] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:34] [Hi_YueNight/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:34] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 12/14 Try to load profile from 'Wynntils'.
+[2025-11-25 22:47:34] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://athena.wynntils.com/user/getInfo'.
+[2025-11-25 22:47:34] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Payload: {"uuid":"2e166b46-2a8f-4f01-9769-db0dab7af561"}
+[2025-11-25 22:47:35] [smallru8/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 403)
+[2025-11-25 22:47:35] [smallru8/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:35] [smallru8/INFO] [CustomSkinLoader Core]: 13/14 Try to load profile from 'CloakPlus'.
+[2025-11-25 22:47:35] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'http://161.35.130.99/capes/smallru8.png'.
+[2025-11-25 22:47:35] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 403)
+[2025-11-25 22:47:35] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:35] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 13/14 Try to load profile from 'CloakPlus'.
+[2025-11-25 22:47:35] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'http://161.35.130.99/capes/Hi_YueNight.png'.
+[2025-11-25 22:47:36] [smallru8/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:36] [smallru8/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:36] [smallru8/INFO] [CustomSkinLoader Core]: 14/14 Try to load profile from 'Cosmetica'.
+[2025-11-25 22:47:36] [smallru8/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.cosmetica.cc/get/cloak?username=smallru8&uuid=f2bf90b0-9ff1-49b5-8731-9e7c7a1f56d9&nothirdparty'.
+[2025-11-25 22:47:36] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:36] [Hi_YueNight/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:36] [Hi_YueNight/INFO] [CustomSkinLoader Core]: 14/14 Try to load profile from 'Cosmetica'.
+[2025-11-25 22:47:36] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.cosmetica.cc/get/cloak?username=Hi_YueNight&uuid=2e166b46-2a8f-4f01-9769-db0dab7af561&nothirdparty'.
+[2025-11-25 22:47:36] [Hi_YueNight/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:36] [Hi_YueNight/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:36] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Hi_YueNight's profile loaded.
+[2025-11-25 22:47:36] [Hi_YueNight/INFO] [CustomSkinLoader Core]: (SkinUrl: http://textures.minecraft.net/texture/5b7180aad94a890333e1ca065ce0dcf5bd53db55bd5b62103938aed9466a28ec , Model: slim , CapeUrl: null  , Expiry: 1764082086)
+[2025-11-25 22:47:38] [smallru8/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:38] [smallru8/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:38] [smallru8/INFO] [CustomSkinLoader Core]: smallru8's profile loaded.
+[2025-11-25 22:47:38] [smallru8/INFO] [CustomSkinLoader Core]: (SkinUrl: http://textures.minecraft.net/texture/e252b7adb85b39df5f5a81472fbe3c35a045ae31ba203f482fdebda43f26878b , Model: slim , CapeUrl: null  , Expiry: 1764082088)
+[2025-11-25 22:47:40] [smallru8/INFO] [CustomSkinLoader Core]: Cached profile will be used.
+[2025-11-25 22:47:40] [smallru8/INFO] [CustomSkinLoader Core]: (SkinUrl: http://textures.minecraft.net/texture/e252b7adb85b39df5f5a81472fbe3c35a045ae31ba203f482fdebda43f26878b , Model: slim , CapeUrl: null  , Expiry: 1764082088)
+[2025-11-25 22:47:40] [rain610/INFO] [CustomSkinLoader Core]: Loading rain610's profile.
+[2025-11-25 22:47:40] [rain610/INFO] [CustomSkinLoader Core]: 1/14 Try to load profile from 'GameProfile'.
+[2025-11-25 22:47:40] [rain610/INFO] [CustomSkinLoader Core]: 2/14 Try to load profile from 'Mojang'.
+[2025-11-25 22:47:40] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.mojang.com/profiles/minecraft'.
+[2025-11-25 22:47:40] [rain610/INFO] [CustomSkinLoader Core]: Payload: ["rain610"]
+[2025-11-25 22:47:41] [rain610/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 73)
+[2025-11-25 22:47:41] [rain610/DEBUG] [CustomSkinLoader Core]: Content: [ {
+  "id" : "891b8b8e51114138a8f6ba301cfa7e8e",
+  "name" : "rain610"
+} ]
+[2025-11-25 22:47:41] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://sessionserver.mojang.com/session/minecraft/profile/891b8b8e51114138a8f6ba301cfa7e8e'.
+[2025-11-25 22:47:41] [rain610/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 609)
+[2025-11-25 22:47:41] [rain610/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 609 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\4225d144a3f73c4eb217885eb1b672d03b944faf' , Expire: 1764082091)
+[2025-11-25 22:47:41] [rain610/DEBUG] [CustomSkinLoader Core]: Content: {
+  "id" : "891b8b8e51114138a8f6ba301cfa7e8e",
+  "name" : "rain610",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc2NDA4MjA2MTczNSwKICAicHJvZmlsZUlkIiA6ICI4OTFiOGI4ZTUxMTE0MTM4YThmNmJhMzAxY2ZhN2U4ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJyYWluNjEwIiwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhmMzI3MzFlNjIwODJjODk1NTg5YzRjNDg0MjJhYTc5MWE5MjBiN2RhYWE1M2VmY2EzMTljZGZhNTk2ZWUzZjAiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+  } ],
+  "profileActions" : [ ]
+}
+[2025-11-25 22:47:41] [rain610/INFO] [CustomSkinLoader Core]: 3/14 Try to load profile from 'LittleSkin'.
+[2025-11-25 22:47:41] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://littleskin.cn/csl/rain610.json'.
+[2025-11-25 22:47:42] [rain610/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: -1)
+[2025-11-25 22:47:42] [rain610/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 2 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\6a72b215a9257aabce8b1798684393ab915cdbe8' , Expire: 1764082156)
+[2025-11-25 22:47:42] [rain610/DEBUG] [CustomSkinLoader Core]: Content: {}
+[2025-11-25 22:47:42] [rain610/INFO] [CustomSkinLoader Core]: Both skin and cape not found.
+[2025-11-25 22:47:42] [rain610/INFO] [CustomSkinLoader Core]: 4/14 Try to load profile from 'BlessingSkin'.
+[2025-11-25 22:47:42] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://skin.prinzeugen.net/rain610.json'.
+[2025-11-25 22:47:42] [rain610/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:42] [rain610/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:42] [rain610/INFO] [CustomSkinLoader Core]: 5/14 Try to load profile from 'ElyBy'.
+[2025-11-25 22:47:42] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'http://skinsystem.ely.by/textures/rain610'.
+[2025-11-25 22:47:43] [Hi_YueNight/INFO] [CustomSkinLoader Core]: Cached profile will be used.
+[2025-11-25 22:47:43] [Hi_YueNight/INFO] [CustomSkinLoader Core]: (SkinUrl: http://textures.minecraft.net/texture/5b7180aad94a890333e1ca065ce0dcf5bd53db55bd5b62103938aed9466a28ec , Model: slim , CapeUrl: null  , Expiry: 1764082086)
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 149)
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 149 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\6d2a029ec48a9a37fa387cc8383060d7ef0af7e6' , Expire: 1764082153)
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Content: {"SKIN":{"url":"http://textures.minecraft.net/texture/8f32731e62082c895589c4c48422aa791a920b7daaa53efca319cdfa596ee3f0","metadata":{"model":"slim"}}}
+[2025-11-25 22:47:43] [rain610/INFO] [CustomSkinLoader Core]: 6/14 Try to load profile from 'SkinMe'.
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'http://www.skinme.cc/uniskin/rain610.json'.
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Failed to request http://www.skinme.cc/uniskin/rain610.json (Exception: java.net.UnknownHostException: www.skinme.cc)
+[2025-11-25 22:47:43] [rain610/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:43] [rain610/INFO] [CustomSkinLoader Core]: 7/14 Try to load profile from 'TLauncher'.
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://auth.tlauncher.org/skin/profile/texture/login/rain610'.
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: -1)
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 149 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\c553577ae02cc02ccae31116549807480efa08d2' , Expire: 1764082155)
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Content: {"SKIN":{"url":"http://textures.minecraft.net/texture/8f32731e62082c895589c4c48422aa791a920b7daaa53efca319cdfa596ee3f0","metadata":{"model":"slim"}}}
+[2025-11-25 22:47:43] [rain610/INFO] [CustomSkinLoader Core]: 8/14 Try to load profile from 'GlitchlessGames'.
+[2025-11-25 22:47:43] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://games.glitchless.ru/api/minecraft/users/profiles/textures/?nickname=rain610'.
+[2025-11-25 22:47:44] [rain610/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:44] [rain610/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:44] [rain610/INFO] [CustomSkinLoader Core]: 9/14 Try to load profile from 'LocalSkin'.
+[2025-11-25 22:47:44] [rain610/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:44] [rain610/INFO] [CustomSkinLoader Core]: 10/14 Try to load profile from 'MinecraftCapes'.
+[2025-11-25 22:47:44] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.minecraftcapes.net/profile/891b8b8e51114138a8f6ba301cfa7e8e'.
+[2025-11-25 22:47:45] [rain610/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 304 , Content Length: -1)
+[2025-11-25 22:47:45] [rain610/DEBUG] [CustomSkinLoader Core]: Cache file found (Length: 152 , Path: 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\5eef5a0244240566e4dde11cf47fe7d9e450003b' , Expire: 0)
+[2025-11-25 22:47:45] [rain610/INFO] [CustomSkinLoader Core]: Try to load from cache 'D:\programs\MultiMC\instances\1.20.11\.minecraft\CustomSkinLoader\caches\5eef5a0244240566e4dde11cf47fe7d9e450003b'.
+[2025-11-25 22:47:45] [rain610/DEBUG] [CustomSkinLoader Core]: Successfully load from cache
+[2025-11-25 22:47:45] [rain610/DEBUG] [CustomSkinLoader Core]: Content: {"animatedCape":false,"capeGlint":false,"upsideDown":false,"animated_cape_url":null,"cape_url":null,"ear_url":null,"textures":{"cape":null,"ears":null}}
+[2025-11-25 22:47:45] [rain610/INFO] [CustomSkinLoader Core]: Both skin and cape not found.
+[2025-11-25 22:47:45] [rain610/INFO] [CustomSkinLoader Core]: 11/14 Try to load profile from 'OptiFine'.
+[2025-11-25 22:47:45] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://optifine.net/capes/rain610.png'.
+[2025-11-25 22:47:45] [rain610/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:45] [rain610/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:45] [rain610/INFO] [CustomSkinLoader Core]: 12/14 Try to load profile from 'Wynntils'.
+[2025-11-25 22:47:45] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://athena.wynntils.com/user/getInfo'.
+[2025-11-25 22:47:45] [rain610/INFO] [CustomSkinLoader Core]: Payload: {"uuid":"891b8b8e-5111-4138-a8f6-ba301cfa7e8e"}
+[2025-11-25 22:47:46] [rain610/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 403)
+[2025-11-25 22:47:46] [rain610/INFO] [CustomSkinLoader Core]: Profile not found.
+[2025-11-25 22:47:46] [rain610/INFO] [CustomSkinLoader Core]: 13/14 Try to load profile from 'CloakPlus'.
+[2025-11-25 22:47:46] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'http://161.35.130.99/capes/rain610.png'.
+[2025-11-25 22:47:47] [rain610/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:47] [rain610/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:47] [rain610/INFO] [CustomSkinLoader Core]: 14/14 Try to load profile from 'Cosmetica'.
+[2025-11-25 22:47:47] [rain610/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.cosmetica.cc/get/cloak?username=rain610&uuid=891b8b8e-5111-4138-a8f6-ba301cfa7e8e&nothirdparty'.
+[2025-11-25 22:47:48] [rain610/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2025-11-25 22:47:48] [rain610/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2025-11-25 22:47:48] [rain610/INFO] [CustomSkinLoader Core]: rain610's profile loaded.
+[2025-11-25 22:47:48] [rain610/INFO] [CustomSkinLoader Core]: (SkinUrl: http://textures.minecraft.net/texture/8f32731e62082c895589c4c48422aa791a920b7daaa53efca319cdfa596ee3f0 , Model: slim , CapeUrl: null  , Expiry: 1764082098)

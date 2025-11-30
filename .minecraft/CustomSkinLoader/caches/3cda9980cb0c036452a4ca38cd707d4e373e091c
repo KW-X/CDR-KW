@@ -1,0 +1,9 @@
+{
+  "id" : "f2bf90b09ff149b587319e7c7a1f56d9",
+  "name" : "smallru8",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc2NDA4MjAzMDMxOSwKICAicHJvZmlsZUlkIiA6ICJmMmJmOTBiMDlmZjE0OWI1ODczMTllN2M3YTFmNTZkOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzbWFsbHJ1OCIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lMjUyYjdhZGI4NWIzOWRmNWY1YTgxNDcyZmJlM2MzNWEwNDVhZTMxYmEyMDNmNDgyZmRlYmRhNDNmMjY4NzhiIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+  } ],
+  "profileActions" : [ ]
+}
